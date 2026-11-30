@@ -25,6 +25,12 @@
 :root { --c-canvas: #f3e7e4; --c-surface: #fbf6f4; --c-ink: #2b292e; --c-ink-soft: #645b62; --c-accent: #34313a; --c-accent-ink: #f8f0ee; --c-accent-deep: #8c4b55; --f-display: "Tenor Sans", "Georgia", serif; --f-text: "Onest", "Segoe UI", system-ui, sans-serif; --h1k: 1; }
 </style>
 <link rel="stylesheet" href="style-prod.css">
+<style>
+/* яркий первый экран: настоящее фото студии заметнее */
+.s-hero__bg img { opacity: .62; filter: saturate(1.2) brightness(1.03); }
+.s-hero__bg::after { background: linear-gradient(180deg, color-mix(in srgb, var(--c-canvas) 22%, transparent), color-mix(in srgb, var(--c-canvas) 88%, transparent)); }
+.s-hero__photo img { box-shadow: var(--shadow); border: 0; }
+</style>
 </head>
 <body class="s-prod" id="top" data-wa="79869631882" data-tg="alisa_epil_ufa" data-max="">
 <header class="s-bar" data-s-bar>
@@ -42,7 +48,7 @@
       <p class="s-lead">Лазерная и восковая депиляция, шугаринг и электроэпиляция. Выберите зоны и отправьте запрос в WhatsApp.</p>
       <ul class="s-ticks"><li>Прайс обновлён 3 ноября</li><li>Лазер, воск, сахар и электроэпиляция</li><li>Запрос на запись в WhatsApp</li></ul>
       <p class="s-rating"><b>5,0</b> на Яндекс.Картах · 95 отзывов</p>
-      <figure class="s-hero__photo"><img class="" src="assets/hero.webp" alt="Нейтральная заглушка вместо фото студии" loading="lazy" decoding="async"><figcaption>Фото студии будет добавлено после согласования</figcaption></figure>
+      <figure class="s-hero__photo"><img class="" src="assets/hero.webp" alt="Кабинет студии Алисы Киселёвой с кушеткой и зеркалом – фото с карточки на Яндекс.Картах" loading="lazy" decoding="async"><figcaption>Кабинет студии · фото с вашей карточки на Яндекс.Картах</figcaption></figure>
     </div>
     <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-calc data-base="0" data-min="0" data-min-note="минимальный заказ" data-per="{}" data-message="Здравствуйте! Хочу записаться: {выбор}. По прайсу на сайте {итого}. Подскажите свободное время." onsubmit="return false">
       <h2 class="s-widget__title">Соберите зоны – узнайте цену</h2>
@@ -59,7 +65,7 @@
       <p class="s-send__note" data-s-copied hidden>Текст скопирован – вставьте его в чат.</p>
       
     </form></div>
-    <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/hero.webp" alt="Нейтральная заглушка вместо фото студии" decoding="async" fetchpriority="high"></figure>
+    <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/hero.webp" alt="" decoding="async" fetchpriority="high"></figure>
   </section>
 
   <section class="s-section s-reveal">
@@ -118,7 +124,7 @@
     </ol>
   </section>
 
-  <section class="s-photos s-reveal" aria-label="Фото"><figure><img class="" src="assets/photo1.webp" alt="Место для фото интерьера студии" loading="lazy" decoding="async"><figcaption>Место для фото интерьера</figcaption></figure><figure><img class="" src="assets/photo2.webp" alt="Место для фото кабинета студии" loading="lazy" decoding="async"><figcaption>Место для фото кабинета</figcaption></figure><figure><img class="" src="assets/photo3.webp" alt="Место для фото оборудования студии" loading="lazy" decoding="async"><figcaption>Место для фото оборудования</figcaption></figure></section>
+  <section class="s-photos s-reveal" aria-label="Фото"><figure><img class="" src="assets/photo1.webp" alt="Холл студии Алисы Киселёвой – фото с карточки на Яндекс.Картах" loading="lazy" decoding="async"><figcaption>Холл студии · фото с карточки</figcaption></figure><figure><img class="" src="assets/photo2.webp" alt="Шугаринг в студии Алисы Киселёвой – фото с карточки на Яндекс.Картах" loading="lazy" decoding="async"><figcaption>Шугаринг · фото с карточки</figcaption></figure><figure><img class="" src="assets/photo3.webp" alt="Вход в студию Алисы Киселёвой – фото с карточки на Яндекс.Картах" loading="lazy" decoding="async"><figcaption>Вход в студию · фото с карточки</figcaption></figure></section>
 
   <section class="s-section s-reveal">
     <header class="s-section__head"><h2>Что важно клиентам</h2></header>
